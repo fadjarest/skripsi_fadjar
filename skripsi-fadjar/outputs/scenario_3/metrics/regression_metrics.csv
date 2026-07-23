@@ -1,0 +1,5 @@
+Metric,Value,Interpretation
+MAE,3979.055947332245,Rata-rata kesalahan prediksi: $3979.06 (86.9% dari rata-rata harga)
+MSE,60522986.18251611,Squared error rata-rata: 60522986.18
+RMSE,7779.65206050477,Deviasi tipikal prediksi: $7779.65 (170.0% dari rata-rata harga)
+R2,0.06922148014851637,LEMAH - Model kurang mampu menjelaskan variansi harga

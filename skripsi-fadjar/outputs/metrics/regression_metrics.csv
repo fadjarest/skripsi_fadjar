@@ -1,0 +1,5 @@
+Metric,Value,Interpretation
+MAE,3369.442121594506,Rata-rata kesalahan prediksi: $3369.44 (64.7% dari rata-rata harga)
+MSE,48698493.65315796,Squared error rata-rata: 48698493.65
+RMSE,6978.430601013236,Deviasi tipikal prediksi: $6978.43 (133.9% dari rata-rata harga)
+R2,0.3678593894306935,CUKUP - Model menjelaskan sebagian variansi harga

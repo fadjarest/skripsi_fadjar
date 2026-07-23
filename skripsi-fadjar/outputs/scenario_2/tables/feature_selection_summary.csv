@@ -1,0 +1,12 @@
+Feature,Max |r| dengan fitur lain,Pasangan Terdekat,Status
+Release date,0.79,Effective pixels,Selected (PCA)
+Max resolution,0.954,Effective pixels,Selected (PCA)
+Low resolution,0.843,Max resolution,Selected (PCA)
+Effective pixels,0.954,Max resolution,Selected (PCA)
+Zoom wide (W),0.699,Weight (inc. batteries),Selected (PCA)
+Zoom tele (T),0.365,Zoom wide (W),"Mix (Raw, non-PCA)"
+Normal focus range,0.539,Zoom wide (W),Selected (PCA)
+Macro focus range,0.398,Normal focus range,"Mix (Raw, non-PCA)"
+Storage included,0.213,Release date,"Mix (Raw, non-PCA)"
+Weight (inc. batteries),0.699,Zoom wide (W),Selected (PCA)
+Dimensions,0.678,Weight (inc. batteries),Selected (PCA)
